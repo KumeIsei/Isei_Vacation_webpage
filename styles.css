@@ -1,0 +1,77 @@
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section, ul, li {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Body styling */
+body {
+    background-color: #e6f2f2;
+    font-family: Georgia, serif;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2e4a3f;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Section styling */
+section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Images */
+img {
+    width: 100%;
+    margin: 15px 0;
+    border-radius: 12px;
+}
+
+/* Image citations */
+.citation {
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* List styling */
+ul {
+    list-style: square;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
